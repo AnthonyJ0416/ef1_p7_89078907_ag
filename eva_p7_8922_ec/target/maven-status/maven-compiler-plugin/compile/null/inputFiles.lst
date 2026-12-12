@@ -1,0 +1,10 @@
+C:\Users\fing.labcom\Documents\PruebaSumativa\eva_p7_8922_ec\src\main\java\ec\edu\uce\pa\paquete\application\VehiculoService.java
+C:\Users\fing.labcom\Documents\PruebaSumativa\eva_p7_8922_ec\src\main\java\ec\edu\uce\pa\paquete\domain\model\Auditoria.java
+C:\Users\fing.labcom\Documents\PruebaSumativa\eva_p7_8922_ec\src\main\java\ec\edu\uce\pa\paquete\domain\model\Vehiculo.java
+C:\Users\fing.labcom\Documents\PruebaSumativa\eva_p7_8922_ec\src\main\java\ec\edu\uce\pa\paquete\domain\repository\AuditoriaRepository.java
+C:\Users\fing.labcom\Documents\PruebaSumativa\eva_p7_8922_ec\src\main\java\ec\edu\uce\pa\paquete\domain\repository\VehiculoRepository.java
+C:\Users\fing.labcom\Documents\PruebaSumativa\eva_p7_8922_ec\src\main\java\ec\edu\uce\pa\paquete\infraestructure\interceptor\AuditarOperacion.java
+C:\Users\fing.labcom\Documents\PruebaSumativa\eva_p7_8922_ec\src\main\java\ec\edu\uce\pa\paquete\infraestructure\interceptor\AuditarOperacionIntercerptor.java
+C:\Users\fing.labcom\Documents\PruebaSumativa\eva_p7_8922_ec\src\main\java\ec\edu\uce\pa\paquete\infraestructure\persistence\AuditoriaRepositoryImpl.java
+C:\Users\fing.labcom\Documents\PruebaSumativa\eva_p7_8922_ec\src\main\java\ec\edu\uce\pa\paquete\infraestructure\persistence\VehiculoRepositoryImpl.java
+C:\Users\fing.labcom\Documents\PruebaSumativa\eva_p7_8922_ec\src\main\java\ec\edu\uce\pa\paquete\Main.java
